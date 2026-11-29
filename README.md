@@ -45,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Pushpendra51/DSA-repo/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Pushpendra51/DSA-repo/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Pushpendra51/DSA-repo/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
