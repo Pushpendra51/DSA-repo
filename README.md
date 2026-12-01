@@ -88,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0196-delete-duplicate-emails](https://github.com/Pushpendra51/DSA-repo/tree/main/0196-delete-duplicate-emails/) | Easy |
 <!---LeetCode Topics End-->
