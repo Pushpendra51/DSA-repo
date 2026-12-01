@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/Pushpendra51/DSA-repo/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pushpendra51/DSA-repo/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Sliding Window
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pushpendra51/DSA-repo/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -62,4 +64,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Pushpendra51/DSA-repo/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
