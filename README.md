@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Pushpendra51/DSA-repo/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Pushpendra51/DSA-repo/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pushpendra51/DSA-repo/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/Pushpendra51/DSA-repo/tree/main/2256-minimum-average-difference/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pushpendra51/DSA-repo/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Pushpendra51/DSA-repo/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Pushpendra51/DSA-repo/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -148,4 +149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pushpendra51/DSA-repo/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/Pushpendra51/DSA-repo/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
