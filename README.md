@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Pushpendra51/DSA-repo/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pushpendra51/DSA-repo/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Pushpendra51/DSA-repo/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Pushpendra51/DSA-repo/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Pushpendra51/DSA-repo/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pushpendra51/DSA-repo/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Pushpendra51/DSA-repo/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Pushpendra51/DSA-repo/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/Pushpendra51/DSA-repo/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pushpendra51/DSA-repo/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Dynamic Programming
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Pushpendra51/DSA-repo/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Pushpendra51/DSA-repo/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Pushpendra51/DSA-repo/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Pushpendra51/DSA-repo/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Design
 | Problem Name | Difficulty |
