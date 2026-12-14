@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Pushpendra51/DSA-repo/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Pushpendra51/DSA-repo/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Pushpendra51/DSA-repo/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pushpendra51/DSA-repo/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Pushpendra51/DSA-repo/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Pushpendra51/DSA-repo/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pushpendra51/DSA-repo/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Pushpendra51/DSA-repo/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Pushpendra51/DSA-repo/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -170,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Pushpendra51/DSA-repo/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Pushpendra51/DSA-repo/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
