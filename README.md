@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pushpendra51/DSA-repo/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pushpendra51/DSA-repo/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Pushpendra51/DSA-repo/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pushpendra51/DSA-repo/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Pushpendra51/DSA-repo/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Pushpendra51/DSA-repo/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pushpendra51/DSA-repo/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pushpendra51/DSA-repo/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pushpendra51/DSA-repo/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Pushpendra51/DSA-repo/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pushpendra51/DSA-repo/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
