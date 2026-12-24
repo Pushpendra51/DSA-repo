@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Pushpendra51/DSA-repo/tree/main/0319-bulb-switcher/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/Pushpendra51/DSA-repo/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pushpendra51/DSA-repo/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -213,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pushpendra51/DSA-repo/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Pushpendra51/DSA-repo/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
