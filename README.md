@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Pushpendra51/DSA-repo/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Pushpendra51/DSA-repo/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/Pushpendra51/DSA-repo/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pushpendra51/DSA-repo/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Pushpendra51/DSA-repo/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Pushpendra51/DSA-repo/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pushpendra51/DSA-repo/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/Pushpendra51/DSA-repo/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Pushpendra51/DSA-repo/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Pushpendra51/DSA-repo/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pushpendra51/DSA-repo/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/Pushpendra51/DSA-repo/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -218,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Pushpendra51/DSA-repo/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Pushpendra51/DSA-repo/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
