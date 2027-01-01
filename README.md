@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Pushpendra51/DSA-repo/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Pushpendra51/DSA-repo/tree/main/1201-ugly-number-iii/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -248,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Pushpendra51/DSA-repo/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Pushpendra51/DSA-repo/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
